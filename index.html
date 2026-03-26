@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Personal portfolio website showcasing projects, skills, and contact information."
+    />
+
+    <title>Dipak — Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <meta name="color-scheme" content="dark light" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Dipak</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#experience">Experience</a>
+         <a class="nav-link" href="#contact">Contact</a>
+
+        <div class="header-actions">
+          <button
+            class="icon-btn"
+            type="button"
+            id="themeToggle"
+            aria-label="Toggle dark mode"
+            title="Toggle theme"
+          >
+            <span class="icon" aria-hidden="true" data-icon="theme"></span>
+          </button>
+          <a class="btn btn-primary" href="#contact">Hire me</a>
+        </div>
+
+        <button
+          class="icon-btn mobile-menu-btn"
+          type="button"
+          id="mobileMenuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="icon" aria-hidden="true" data-icon="menu"></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <div class="container mobile-menu-inner" role="dialog" aria-label="Mobile menu">
+          <a class="mobile-link" href="#about">About</a>
+          <a class="mobile-link" href="#skills">Skills</a>
+          <a class="mobile-link" href="#projects">Projects</a>
+          <a class="mobile-link" href="#experience">Experience</a>
+          <a class="mobile-link" href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-left">
+            <p class="eyebrow">Software Developer</p>
+            <h1 class="hero-title">
+              I build clean, fast web experiences that users enjoy.
+            </h1>
+            <p class="hero-subtitle">
+              I’m Dipak. I focus on modern front-end development, crisp UI, and
+              reliable engineering. Here are a few projects and ways to work with me.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects">View projects</a>
+              <a class="btn btn-secondary" href="./resume.pdf" target="_blank" rel="noreferrer">
+                Download resume
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-k">Location</span>
+                <span class="meta-v">Bhaktapur, Nepal</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-k">Email</span>
+                <button class="linklike" type="button" data-copy="youremail@example.com">
+                  dipakraut731@gmail.com
+                </button>
+              </div>
+              <div class="meta-item">
+                <span class="meta-k">Availability</span>
+                <span class="meta-v">Open to internships & freelance</span>
+              </div>
+            </div>
+
+            <div class="social">
+              <a class="chip" href="https://github.com/" target="_blank" rel="noreferrer">
+                <img class="chip-icon" src="./photo/github.png" alt="github" />
+                GitHub
+              </a>
+              <!--
+              <a class="chip" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+                <span class="icon" aria-hidden="true" data-icon="linkedin"></span>
+                LinkedIn
+              </a>
+              <a class="chip" href="https://x.com/" target="_blank" rel="noreferrer">
+                <span class="icon" aria-hidden="true" data-icon="x"></span>
+                X
+              </a>-->
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="profile-card">
+              <div class="profile-top">
+                <div class="avatar" aria-hidden="true">
+                  <span>DP</span>
+                </div>
+                <div>
+                  <div class="profile-name">Dipak</div>
+                  <div class="profile-role">Front-end Developer</div>
+                </div>
+              </div>
+
+              <div class="profile-stats">
+                <div class="stat">
+                  <div class="stat-n">will update soon</div>
+                  <div class="stat-l">Projects</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-n">2+</div>
+                  <div class="stat-l">Years learning</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-n">100%</div>
+                  <div class="stat-l">On-time delivery</div>
+                </div>
+              </div>
+
+              <div class="profile-actions">
+                <a class="btn btn-secondary btn-wide" href="#contact">Let’s talk</a>
+                <a class="btn btn-ghost btn-wide" href="#projects">See work</a>
+              </div>
+
+              <p class="profile-note">
+                Tip: click your email to copy it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">About</h2>
+            <p class="section-desc">
+              A short story about what I do and how I work.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3 class="card-title">What I’m focused on</h3>
+              <p class="card-text">
+                I like building modern websites and web apps with clean UI, strong
+                performance, and good accessibility. I’m comfortable taking a feature
+                from idea → design → implementation → deployment.
+              </p>
+              <ul class="bullet">
+                <li>Responsive UI, component-driven development</li>
+                <li>Performance, best practices, and clean code</li>
+                <li>Clear communication and reliable delivery</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3 class="card-title">What I’m looking for</h3>
+              <p class="card-text">
+                I’m open to internships, freelance work, and entry-level roles where I can
+                ship real features and grow with a team.
+              </p>
+              <div class="callout">
+                <div class="callout-k">Currently learning</div>
+                <div class="callout-v">React, TypeScript, and backend basics</div>
+              </div>
+              <div class="callout">
+                <div class="callout-k">Next goal</div>
+                <div class="callout-v">Build 3 production-ready case studies</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-desc">Tools and technologies I use regularly.</p>
+          </div>
+
+          <div class="skills">
+            <div class="skill-card">
+              <h3 class="card-title">Front-end</h3>
+              <div class="pill-row">
+                <span class="pill">HTML</span>
+                <span class="pill">CSS</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">React</span>
+               <!-- <span class="pill">TypeScript</span>-->
+              </div>
+            </div>
+            <div class="skill-card">
+              <h3 class="card-title">UI / UX</h3>
+              <div class="pill-row">
+                <span class="pill">Responsive design</span>
+                <span class="pill">Accessibility</span>
+                <span class="pill">Design systems</span>
+                <!--<span class="pill">Figma</span>-->
+              </div>
+            </div>
+            <div class="skill-card">
+              <h3 class="card-title">Backend basics</h3>
+              <div class="pill-row">
+                <span class="pill">Node.js</span>
+                <!--<span class="pill">REST APIs</span>-->
+                <span class="pill">MongoDB</span>
+                <!--<span class="pill">Firebase</span>-->
+              </div>
+            </div>
+            <div class="skill-card">
+              <h3 class="card-title">Workflow</h3>
+              <div class="pill-row">
+               <span class="pill">Git</span>
+                <span class="pill">GitHub</span>
+                <!--<span class="pill">Vercel</span>-->
+                <!--<span class="pill">Netlify</span>-->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-desc">
+              <h1>i have not built any projects yet but i will soon.</h1>
+            </p>
+          </div>
+<!--
+          <div class="projects">
+            <article class="project-card">
+              <img
+                class="project-shot"
+                src="./assets/projects/taskflow.svg"
+                alt="TaskFlow project screenshot"
+                loading="lazy"
+              />-->
+              <!--
+              <div class="project-top">
+                <h3 class="project-title">TaskFlow</h3>
+                <span class="tag">Web App</span>
+              </div>
+              <p class="project-desc">
+                A clean task manager with filtering, local storage persistence, and keyboard shortcuts.
+              </p>
+              <div class="pill-row">
+                <span class="pill pill-muted">HTML</span>
+                <span class="pill pill-muted">CSS</span>
+                <span class="pill pill-muted">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noreferrer">Live</a>
+                <a class="btn btn-secondary" href="#" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-shot"
+                src="./assets/projects/shoplite.svg"
+                alt="ShopLite project screenshot"
+                loading="lazy"
+              />
+              <div class="project-top">
+                <h3 class="project-title">ShopLite</h3>
+                <span class="tag">E-commerce</span>
+              </div>
+              <p class="project-desc">
+                Product listing, cart, and checkout UI with a strong focus on UX and responsiveness.
+              </p>
+              <div class="pill-row">
+                <span class="pill pill-muted">React</span>
+                <span class="pill pill-muted">TypeScript</span>
+                <span class="pill pill-muted">CSS</span>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noreferrer">Live</a>
+                <a class="btn btn-secondary" href="#" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img
+                class="project-shot"
+                src="./assets/projects/devnotes.svg"
+                alt="DevNotes project screenshot"
+                loading="lazy"
+              />
+              <div class="project-top">
+                <h3 class="project-title">DevNotes</h3>
+                <span class="tag">Productivity</span>
+              </div>
+              <p class="project-desc">
+                Notes app with markdown preview and fast search. Built as a polished UI exercise.
+              </p>
+              <div class="pill-row">
+                <span class="pill pill-muted">JavaScript</span>
+                <span class="pill pill-muted">Markdown</span>
+                <span class="pill pill-muted">LocalStorage</span>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noreferrer">Live</a>
+                <a class="btn btn-secondary" href="#" target="_blank" rel="noreferrer">GitHub</a>
+              </div>-->
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-desc"><h1>i have not worked on any project yet but i will soon.</h1></p>
+          </div>
+<!--
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content card">
+                <div class="timeline-top">
+                  <h3 class="card-title">Freelance / Personal Projects</h3>
+                  <span class="muted">2024 — Present</span>
+                </div>
+                <p class="card-text">
+                  Built multiple UI-focused projects, practiced deployment, and improved
+                  fundamentals in JavaScript and React.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content card">
+                <div class="timeline-top">
+                  <h3 class="card-title">Learning & Certifications</h3>
+                  <span class="muted">2023 — 2024</span>
+                </div>
+                <p class="card-text">
+                  Focused on web development basics, responsive design, and building a strong project portfolio.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>-->
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-desc">
+              Want to work together? Send a message.
+            </p>
+          </div>
+
+          <div class="contact-wrap">
+            <div class="card">
+              <h3 class="card-title">Message</h3>
+              <form class="form" id="contactForm">
+                <label class="field">
+                  <span class="label">Name</span>
+                  <input class="input" name="name" autocomplete="name" placeholder="Your name" required />
+                </label>
+                <label class="field">
+                  <span class="label">Email</span>
+                  <input
+                    class="input"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </label>
+                <label class="field">
+                  <span class="label">Message</span>
+                  <textarea
+                    class="input textarea"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell me about your project..."
+                    required
+                  ></textarea>
+                </label>
+                <button class="btn btn-primary" type="submit">Send</button>
+                <p class="muted small" id="contactHint">
+                  This opens your email app .
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <p class="quick-social-note">For quick contact, click any of it.</p>
+          <div class="quick-social" aria-label="Quick links">
+            <a class="quick-social-link" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+              <img class="social-icon" src="./photo/github.png" alt="github" />
+            </a>
+            <a class="quick-social-link" href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook" title="Facebook">
+              <img class="social-icon" src="./photo/facebook.png" alt="facebook " />
+            </a>
+            <a class="quick-social-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram">
+              <img class="social-icon" src="./photo/instagram.jpg" alt="instagram" />
+            </a>
+            <a class="quick-social-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <img class="social-icon" src="./photo/linkedin.png" alt="linkedin" />
+            </a>
+            <a class="quick-social-link" href="https://mail.google.com/" target="_blank" rel="noreferrer" aria-label="Email" title="Email">
+              <img class="social-icon" src="./photo/email.jpg" alt="email" />
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="muted">© <span id="year"></span> Dipak. All rights reserved.</span>
+        <span class="muted">Built with HTML, CSS, and JavaScript.</span>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
